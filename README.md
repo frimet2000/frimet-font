@@ -53,6 +53,20 @@ Frimet is **free for personal and commercial use**, with one condition: visible 
 
 You may not sell the font itself, and you may not distribute modified versions under the name Frimet. Full terms: [LICENSE.md](LICENSE.md).
 
+### Extended commercial license — $49 / ₪149 one-time
+
+Need Frimet **without credit**, as part of your **branding or logo**, or **embedded in a commercial product or app**? An extended license covers all three, one-time, no royalties. Launch price: **$49 / ₪149**.
+
+To purchase, email **[frimet@gmail.com](mailto:frimet@gmail.com)** with the subject "Frimet extended license".
+
+## Support
+
+Frimet is free with credit, and stays that way. If it saved your headlines from template-land, you can support future weights, niqqud and accented Latin via GitHub Sponsors (once enabled on this account) — or simply star the repo and share it with a designer.
+
+## Frimet Design
+
+Frimet is designed by **Gilad Frimet / Frimet Design** — website design and branding with a human hand, in Hebrew and English. For projects: **[frimet@gmail.com](mailto:frimet@gmail.com)**
+
 ## Building from source
 
 Full source is in this repo: [`build/build_original.py`](build/build_original.py) (original Hebrew skeletons) and [`build/build_extended.py`](build/build_extended.py) (Latin + two weights). Requires Python with `fonttools`, `brotli`, `shapely`.

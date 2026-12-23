@@ -24,6 +24,16 @@ You may use the Frimet typeface **free of charge**, for personal and commercial 
 
 5. **Embedding.** Embedding the font in websites, apps, documents and other products is allowed, provided the credit condition is met.
 
+## Extended commercial license
+
+The free license above requires visible credit and does not cover use as a primary branding/logo element or embedding in a commercial product or app offered to third parties. For those uses, an **extended commercial license** is available as a one-time purchase (launch price **$49 / ₪149**, no royalties), covering:
+
+- Use without the credit requirement
+- Branding and logo use
+- Embedding in a commercial product or app
+
+To purchase, contact **frimet@gmail.com** with the subject "Frimet extended license". The extended license is granted in writing upon payment; until then, the free-license conditions apply.
+
 ## No warranty
 
 THE FONT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE DESIGNER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE FONT.

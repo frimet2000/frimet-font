@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frimet — פונט עברי־לטיני</title>
+<style>
+  @font-face { font-family:'Frimet'; font-weight:700; src:url('dist/Frimet-Bold.woff2') format('woff2'); }
+  @font-face { font-family:'Frimet'; font-weight:400; src:url('dist/Frimet-Regular.woff2') format('woff2'); }
+  body { margin:0; background:#0d1b3e; color:#f4ead8; font-family:'Frimet',sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:48px 24px 80px; }
+  .kicker { color:#c98a4b; font-weight:700; letter-spacing:.04em; }
+  h1 { font-size:clamp(56px,11vw,132px); line-height:1.05; margin:.1em 0; font-weight:700; }
+  h2 { font-size:clamp(30px,5vw,54px); margin:1.4em 0 .3em; font-weight:700; }
+  .regular { font-weight:400; }
+  .latin { direction:ltr; text-align:left; }
+  .try { background:#13265a; border:2px solid #c98a4b; border-radius:18px; padding:20px; }
+  .try div { font-size:clamp(34px,6vw,72px); line-height:1.25; outline:none; min-height:1.3em; }
+  .glyphs { font-size:clamp(28px,4.4vw,48px); line-height:1.6; word-spacing:.25em; }
+  p.note { font-size:20px; line-height:1.7; max-width:46em; }
+  .copper { color:#c98a4b; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">FRIMET DESIGN · גרסה 1.100 · טיוטה לפני פרסום</div>
+  <h1>מצאתי לי<br><span class="latin">Frimet</span></h1>
+  <p class="note regular">פונט תצוגה עברי־לטיני מקורי, מצויר בציפורן רחבה וירטואלית.
+  נבנה כדי שכותרות לא ייראו כמו תבנית AI גנרית. שני משקלים: Bold ו־Regular.</p>
+
+  <h2>נסו בעצמכם</h2>
+  <div class="try"><div contenteditable="true" spellcheck="false">מטפלים בעברית, בכל מקום בעולם — Therapy in Hebrew</div></div>
+
+  <h2>Bold</h2>
+  <div class="glyphs">אבגדהוזחטיךכלםמןנסעףפץצקרשת</div>
+  <div class="glyphs latin">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 ₪!?.,:;-–—/()+'"</div>
+
+  <h2 class="regular">Regular</h2>
+  <div class="glyphs regular">אבגדהוזחטיךכלםמןנסעףפץצקרשת</div>
+  <div class="glyphs latin regular">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 ₪!?.,:;-–—/()+'"</div>
+
+  <h2>כותרות מעורבות</h2>
+  <div class="glyphs">קלינאות תקשורת <span class="latin">Speech Therapy</span> · טיפול זוגי <span class="latin">Couples</span></div>
+  <div class="glyphs regular">ישראלים בחו״ל <span class="latin">Israelis Abroad</span> · מחיר חציוני <span class="latin">400 ₪</span></div>
+
+  <p class="note regular copper">הרישיון עדיין טיוטה וממתין לאישור גלעד פרימט לפני הפצה.</p>
+</main>
+</body>
+</html>

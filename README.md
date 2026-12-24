@@ -20,7 +20,7 @@ Every letter in Frimet is a hand-drawn skeleton swept with a virtual broad nib (
 | **Bold 700** — the original | [Frimet-Bold.ttf](dist/Frimet-Bold.ttf) | [Frimet-Bold.woff2](dist/Frimet-Bold.woff2) |
 | **Regular 400** | [Frimet-Regular.ttf](dist/Frimet-Regular.ttf) | [Frimet-Regular.woff2](dist/Frimet-Regular.woff2) |
 
-Version **1.1.0**. Live specimen with editable text: [`specimen.html`](specimen.html).
+Version **1.2.0**: the Latin letters were redrawn, with open counters and kerning. Live specimen with editable text: [`specimen.html`](specimen.html).
 
 ## Use on a website
 
@@ -55,7 +55,7 @@ You may not sell the font itself, and you may not distribute modified versions u
 
 ### Extended commercial license — $45 one-time
 
-Need Frimet **without credit**, as part of your **branding or logo**, or **embedded in a commercial product or app**? An extended license covers all three, one-time, no royalties. It also adds **Frimet Text**, three Hebrew text weights. Price: **$45**.
+Need Frimet **without the credit line**, for example in a logo, on packaging or in an app? The extended license removes the credit condition, one-time, no royalties. It also adds **Frimet Text**, three Hebrew text weights. Price: **$45**.
 
 **[Buy the extended license](https://frimet-font.vercel.app/en/)** — you get the download link right after payment.
 
@@ -69,7 +69,13 @@ Frimet is designed by **Gilad Frimet / Frimet Design** — website design and br
 
 ## Building from source
 
-Full source is in this repo: [`build/build_original.py`](build/build_original.py) (original Hebrew skeletons) and [`build/build_extended.py`](build/build_extended.py) (Latin + two weights). Requires Python with `fonttools`, `brotli`, `shapely`.
+The Latin letters and their kerning are built by [`build/build_latin.py`](build/build_latin.py), which redraws them in the font files in `dist` and leaves the Hebrew untouched:
+
+```
+python build/build_latin.py dist out
+```
+
+Requires Python with `fonttools`, `brotli`, `shapely`.
 
 ---
 

@@ -53,11 +53,11 @@ Frimet is **free for personal and commercial use**, with one condition: visible 
 
 You may not sell the font itself, and you may not distribute modified versions under the name Frimet. Full terms: [LICENSE.md](LICENSE.md).
 
-### Extended commercial license — $49 / ₪149 one-time
+### Extended commercial license — $45 one-time
 
-Need Frimet **without credit**, as part of your **branding or logo**, or **embedded in a commercial product or app**? An extended license covers all three, one-time, no royalties. Launch price: **$49 / ₪149**.
+Need Frimet **without credit**, as part of your **branding or logo**, or **embedded in a commercial product or app**? An extended license covers all three, one-time, no royalties. It also adds **Frimet Text**, three Hebrew text weights. Price: **$45**.
 
-To purchase, email **[frimet@gmail.com](mailto:frimet@gmail.com)** with the subject "Frimet extended license".
+**[Buy the extended license](https://frimet-font.vercel.app/en/)** — you get the download link right after payment.
 
 ## Support
 

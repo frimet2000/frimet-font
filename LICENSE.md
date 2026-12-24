@@ -26,13 +26,13 @@ You may use the Frimet typeface **free of charge**, for personal and commercial 
 
 ## Extended commercial license
 
-The free license above requires visible credit and does not cover use as a primary branding/logo element or embedding in a commercial product or app offered to third parties. For those uses, an **extended commercial license** is available as a one-time purchase (launch price **$49 / ₪149**, no royalties), covering:
+The free license above requires visible credit and does not cover use as a primary branding/logo element or embedding in a commercial product or app offered to third parties. For those uses, an **extended commercial license** is available as a one-time purchase (**$45**, no royalties), covering:
 
 - Use without the credit requirement
 - Branding and logo use
 - Embedding in a commercial product or app
 
-To purchase, contact **frimet@gmail.com** with the subject "Frimet extended license". The extended license is granted in writing upon payment; until then, the free-license conditions apply.
+To purchase, go to https://frimet-font.vercel.app/en/. The extended license is granted upon payment, under the terms at https://frimet-font.vercel.app/terms/#en; until then, the free-license conditions apply.
 
 ## No warranty
 
